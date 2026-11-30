@@ -1,0 +1,40 @@
+TITAN SCYTHE - FREEWARE LICENSE
+
+Copyright (c) 2026 Adam Rogers. All rights reserved.
+
+1. Free to use. You may install and use Titan Scythe free of charge, for
+   personal or commercial purposes, on any number of computers, including
+   computers you manage for others.
+
+2. Redistribution. You may share the original, unmodified installer or
+   portable package, free of charge. You may not sell it, bundle it with
+   other software for sale, or redistribute a modified copy.
+
+3. No reverse engineering. You may not modify, decompile, disassemble or
+   create derivative works from the program, except where applicable law
+   expressly allows it despite this restriction. The PowerShell scripts the
+   program writes to disk may be read and run for your own use.
+
+4. What the program does. Titan Scythe uninstalls software, deletes files and
+   registry keys it identifies as leftovers, changes Windows settings and
+   policies, hides Windows updates and runs system optimization scripts. You
+   choose what it does and you are responsible for those choices. Back up
+   anything important first.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+6. Limitation of liability. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+   BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING LOSS OF DATA,
+   SYSTEM DAMAGE OR DOWNTIME, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. Trademarks. Windows, Microsoft Edge, Outlook, Teams, OneDrive and Copilot
+   are trademarks of Microsoft Corporation. Other product names are the
+   property of their owners. Titan Scythe is not affiliated with or endorsed
+   by any of them.
+
+8. Termination. This license ends automatically if you break its terms. You
+   must then delete all copies.
